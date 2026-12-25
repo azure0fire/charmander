@@ -1,8 +1,8 @@
 [한국어](../국문/파이리에%20관한%20연구.md) · [日本語](../일문/ヒトカゲに関する研究.md) · [PDF](A%20Study%20on%20Charmander.pdf)
 
-# Charmander: The Flame That Must Not Go Out
+# Ignition, Maintenance and Temperature<br>of the Tail Flame of Charmander
 
-<p align="center">A Study of the Origin, Vital Link, Emotional Responses and Temperature of Charmander's Tail Flame</p>
+<p align="center">A Model Based on Pokédex Entries, Combustion Theory and Physiology</p>
 
 <p align="right">Aiden Azure</p>
 
@@ -34,21 +34,21 @@ Keywords: Charmander, tail flame, Blaze, Solar Power, diffusion flame, self-igni
 - [4. Flame Structure and Life Linkage](#c4)
   - [4.1 Analysis of Pokédex descriptions](#c41)
   - [4.2 Structure of the flame gland](#c42)
-  - [4.3 Hatching and first ignition](#c43)
+  - [4.3 Initial ignition at hatching](#c43)
   - [4.4 Maintenance and flow control](#c44)
   - [4.5 Life linkage](#c45)
 - [5. How the Flame Changes with State](#c5)
-  - [5.1 Changes with emotion](#c51)
-  - [5.2 Changes with health](#c52)
+  - [5.1 Effects of emotional state](#c51)
+  - [5.2 Effects of health status](#c52)
   - [5.3 Temperature and radiation](#c53)
   - [5.4 Fuel use and energy demand](#c54)
 - [6. Living Environment and Safety](#c6)
-  - [6.1 Sleep](#c61)
-  - [6.2 Cold](#c62)
-  - [6.3 Rain and water](#c63)
+  - [6.1 Flame management during sleep](#c61)
+  - [6.2 Effects of low ambient temperature](#c62)
+  - [6.3 Effects of rain and immersion](#c63)
   - [6.4 Fire detectors](#c64)
   - [6.5 Safe distance](#c65)
-- [7. Interpreting the Battle Data](#c7)
+- [7. Analysis of Battle Statistics and Abilities](#c7)
   - [7.1 Base stats](#c71)
   - [7.2 Blaze](#c72)
   - [7.3 Solar Power](#c73)
@@ -230,15 +230,15 @@ The entries fall into the six types shown in Table 2. Table 3 gives the text for
 
 Table 3 covers 30 versions. Health accounts for 15 (half), emotion for 5, disposition and water for 4, the sound of burning for 3, and birth and survival for 3. The Pokédex's most frequent point, then, is that the flame shows how the body is doing, and any model should treat the flame as part of the fuel system, not as a separate device. Phrases such as "life force" and "a measure of its life" tie its strength directly to vitality.
 
-<b>Present from birth, tied to survival.</b> These entries set the framework. A flame present from birth implies that ignition is part of hatching, so obtaining fire from outside afterward will not do. That life ends when the flame goes out implies either that it cannot be relit or that whatever puts it out is already fatal. Our model allows for both.
+<b>Innateness and link to survival.</b> These entries set the framework. A flame present from birth implies that ignition is part of hatching, so obtaining fire from outside afterward will not do. That life ends when the flame goes out implies either that it cannot be relit or that whatever puts it out is already fatal. Our model allows for both.
 
 <b>Health and emotion.</b> Both types say that the strength of the flame follows the state of the body; they differ in time scale. Changes tied to health can be read as lasting days or longer, and those tied to emotion as lasting seconds to minutes. We explain the former by the capacity to make and store fuel and the latter by rapid control of flow through a sphincter and its nerves.
 
-<b>Water.</b> We take the steam that spouts from the tail tip in the rain to be water flashing off the flame, which puts the surroundings of the flame above 212 °F (100 °C). The entry about burning through a light wetting adds the condition that the animal be healthy. Resistance to water is thus not fixed but depends on bodily condition, linking these entries to those on health.
+<b>Relation to water.</b> We take the steam that spouts from the tail tip in the rain to be water flashing off the flame, which puts the surroundings of the flame above 212 °F (100 °C). The entry about burning through a light wetting adds the condition that the animal be healthy. Resistance to water is thus not fixed but depends on bodily condition, linking these entries to those on health.
 
-<b>Sound.</b> A sound audible only in quiet places must be very faint, as one would expect of a gentle, slow-jet flame. It might come from tiny pops as fuel vaporizes or from air currents, but the Pokédex gives no way to choose.
+<b>Combustion sound.</b> A sound audible only in quiet places must be very faint, as one would expect of a gentle, slow-jet flame. It might come from tiny pops as fuel vaporizes or from air currents, but the Pokédex gives no way to choose.
 
-<b>Disposition.</b> A liking for heat says nothing directly about the flame. It does fit a body built to withstand high temperatures, and the idea that fuel may circulate better when the body is warm. We return to this under cold (Section 6) and Solar Power (Section 7).
+<b>Thermal preference.</b> A liking for heat says nothing directly about the flame. It does fit a body built to withstand high temperatures, and the idea that fuel may circulate better when the body is warm. We return to this under cold (Section 6) and Solar Power (Section 7).
 
 <a name="c42"></a>
 
@@ -250,11 +250,11 @@ We posit an organ at the tip of the tail, the flame gland. Figure 1 shows where 
 
 <p align="center"><img src="figures/fig2.en.svg" alt="Top: the three stages of ignition at hatching: separate storage, membrane rupture, ignition. Bottom: cross-section of the tail tip in the ordinary state: fuel vessel, flame gland, regulating sphincter, sympathetic nerve, heat-resistant tissue, tail bone, and the fuel-vapor region, luminous region and reaction zone of the flame" width="600"><br>Figure 2. Hypothesized structure and operation of the flame gland (schematic, not to scale)</p>
 
-<b>Protection.</b> Carrying a flame of roughly 1,800 °F (1,000 °C) next to the body demands tissue that can take the heat. The reaction zone of a diffusion flame sits a little away from the fuel outlet, with relatively cool vapor at its base, so the skin never meets the hottest region. The exposure is nonetheless continuous, and we assume thick scales, heat-resistant tissue and a blood supply that carries heat off.
+<b>Thermal protection.</b> Carrying a flame of roughly 1,800 °F (1,000 °C) next to the body demands tissue that can take the heat. The reaction zone of a diffusion flame sits a little away from the fuel outlet, with relatively cool vapor at its base, so the skin never meets the hottest region. The exposure is nonetheless continuous, and we assume thick scales, heat-resistant tissue and a blood supply that carries heat off.
 
 <a name="c43"></a>
 
-### 4.3 Hatching and first ignition
+### 4.3 Initial ignition at hatching
 
 The thorniest part of "from birth" is timing. A flame lit early inside the egg would injure the occupant; one lit long after hatching would contradict the Pokédex. We propose two chambers in the tail tip of the unhatched Charmander, separated by a thin membrane. One holds lipid fuel drawn from the yolk, and the other an agent that reacts violently on contact with air or fuel.
 
@@ -297,7 +297,7 @@ This section looks at how emotion and health change the flame and calculates tem
 
 <a name="c51"></a>
 
-### 5.1 Changes with emotion
+### 5.1 Effects of emotional state
 
 Table 5 summarizes the behavior in each state, and Figure 3 compares the shapes.
 
@@ -322,7 +322,7 @@ The frequencies listed extrapolate Eq. (4) to small flames and are for reference
 
 <a name="c52"></a>
 
-### 5.2 Changes with health
+### 5.2 Effects of health status
 
 <b>Weakened.</b> Less fuel means a smaller flame, which loses proportionally more heat and runs cooler. A cooler flame returns less heat to its fuel, and vaporization slackens further. This vicious circle pushes the flame toward its lower limit, where a gust or a splash can finish it. Hence the need to shelter a frail Charmander from wind and rain.
 
@@ -404,7 +404,7 @@ We now apply these results to sleep, cold, rain, fire detection and safe clearan
 
 <a name="c61"></a>
 
-### 6.1 Sleep
+### 6.1 Flame management during sleep
 
 The flame has to stay lit through the night. During sleep the parasympathetic system prevails and movement nearly stops, so we assume the sphincter narrows and output drops to 15 W, three quarters of the calm level. That remains well above the 5 W of the weakened state and leaves a safety margin.
 
@@ -414,7 +414,7 @@ The chief danger at night is a change of position. A tail that ends up under the
 
 <a name="c62"></a>
 
-### 6.2 Cold
+### 6.2 Effects of low ambient temperature
 
 Could the tail flame keep Charmander warm? Using the approximation 0.1M<sup>2/3</sup> (the coefficient lies within the 0.057–0.13 range reported for rabbits and other animals [11]), its surface area is about 4.5 sq ft (0.42 m²). Ignoring insulation and taking a heat transfer coefficient of 8 W/m²·K (within the 2–25 W/m²·K range for natural convection in gases [10]) with skin at 95 °F (35 °C), the body loses about 50 W at 68 °F (20 °C) and about 120 W at 32 °F (0 °C).
 
@@ -426,7 +426,7 @@ The result sits comfortably with Charmander's liking for heat: carrying a flame 
 
 <a name="c63"></a>
 
-### 6.3 Rain and water
+### 6.3 Effects of rain and immersion
 
 Heating and evaporating a gram of water that starts at 68 °F (20 °C) takes about 2.59 kJ. Even if every joule went into evaporation, a calm flame could dispose of only about 0.46 g per minute. For rain falling on a horizontal disk of diameter D, that corresponds to about 0.9 in (22 mm) per hour. Because only part of the heat reaches the water, and the water cools the fuel surface, lighter rain could still extinguish it. The figure is consistent with a flame that survives a slight wetting, but heavy rain is a real threat.
 
@@ -466,7 +466,7 @@ A silent detector is no guarantee of safety. A small flame can ignite bedding, a
 
 <b>Radiant heat.</b> Taking 30% of the output as radiation and applying q = 0.3Q / 4πr², the flux reaches about 10 kW/m², the threshold for easily ignited items [16], only within about 0.5 in (1.2 cm), even in rage. Intensity falls with the square of distance: with about 6 W radiated at rest, the flux at 1.6 ft (0.5 m) is about 2 W/m², trivial beside sunlight at about 1,000 W/m². Distant objects will not catch fire from radiation alone. The risks are direct contact and the hot gas rising straight up from the flame, so clearance above matters more than clearance to the side.
 
-<b>The hot plume.</b> We use the centerline approximation ΔT = 25 Q<sub>c</sub><sup>2/3</sup> (z − z<sub>0</sub>)<sup>-5/3</sup> [8], with Q<sub>c</sub> = 0.7Q in kW and virtual origin z<sub>0</sub> = −1.02D + 0.083Q<sup>2/5</sup>. The temperature rise is about 360 °F some 1.2 in (3 cm) above the tail tip when calm and 1.6 in (4 cm) when enraged. Again, the formula comes from far larger fires and indicates only the order of magnitude.
+<b>Thermal plume.</b> We use the centerline approximation ΔT = 25 Q<sub>c</sub><sup>2/3</sup> (z − z<sub>0</sub>)<sup>-5/3</sup> [8], with Q<sub>c</sub> = 0.7Q in kW and virtual origin z<sub>0</sub> = −1.02D + 0.083Q<sup>2/5</sup>. The temperature rise is about 360 °F some 1.2 in (3 cm) above the tail tip when calm and 1.6 in (4 cm) when enraged. Again, the formula comes from far larger fires and indicates only the order of magnitude.
 
 <b>Recommended clearance.</b> Charmander moves about, swings its tail and flares when angry. Rather than rely on the calculated distances, we recommend the familiar candle rule of at least 12 inches (30 cm) [22] from curtains, bedding and paper, with more room overhead. It is best not to let Charmander sleep on a bed.
 
@@ -474,7 +474,7 @@ Around the home we recommend the following. Keep paper, fabric and dried plants 
 
 <a name="c7"></a>
 
-## 7. Interpreting the Battle Data
+## 7. Analysis of Battle Statistics and Abilities
 
 Stats and move values are chosen to balance a game. The biological readings offered here interpret those choices through our model; the numbers are not evidence for it.
 
@@ -504,9 +504,9 @@ The <b>sustaining flame</b> on the tail and the <b>attack flame</b> from the mou
 
 <b>Two different conditions.</b> The weak animal of the Pokédex is in poor health, with its whole fuel system run down. Blaze is triggered when battle damage pushes HP below a third. A freshly injured Charmander may still have its reserves and circulation intact. If fuel can be mobilized after acute injury but is lacking in chronic decline, the two descriptions do not conflict.
 
-<b>How much fuel.</b> Suppose the sphincter pinches off the supply to the tail and diverts more to a spraying gland in the mouth. One attack using 0.035 oz (1 g) of fat (37.7 kJ) consumes what would keep a calm tail flame going for about 31 minutes, a small draw on a 1.9 lb (850 g) reserve. Burned in one second, however, it releases about 38 kW, some 1,900 times the tail's 20 W. The attack is brief but on a wholly different scale. Trimming the tail's share cannot supply it; fuel stored in the glands must be drawn down, so we would expect the tail flame to stay small for a while after Blaze.
+<b>Fuel requirement.</b> Suppose the sphincter pinches off the supply to the tail and diverts more to a spraying gland in the mouth. One attack using 0.035 oz (1 g) of fat (37.7 kJ) consumes what would keep a calm tail flame going for about 31 minutes, a small draw on a 1.9 lb (850 g) reserve. Burned in one second, however, it releases about 38 kW, some 1,900 times the tail's 20 W. The attack is brief but on a wholly different scale. Trimming the tail's share cannot supply it; fuel stored in the glands must be drawn down, so we would expect the tail flame to stay small for a while after Blaze.
 
-<b>What "1.5 times" means.</b> The multiplier belongs to the damage formula and implies neither 1.5 times the fuel nor 1.5 times the temperature. A temperature 1.5 times higher would in fact exceed the adiabatic limit, so the extra power is better read as more fuel or a tighter jet.
+<b>Interpretation of the 1.5× multiplier.</b> The multiplier belongs to the damage formula and implies neither 1.5 times the fuel nor 1.5 times the temperature. A temperature 1.5 times higher would in fact exceed the adiabatic limit, so the extra power is better read as more fuel or a tighter jet.
 
 <a name="c73"></a>
 
@@ -518,7 +518,7 @@ A rough estimate shows how much sunshine Charmander absorbs. With an irradiance 
 
 <b>Heat load.</b> If none of those 70 W escaped, an 18.7 lb (8.5 kg) body with a specific heat of 3.5 kJ/kg·K would warm by about 8 K in an hour. Convection, radiation and evaporation do carry heat away, but the figure shows that strong sun is no small burden for a small animal. Taken with its liking for heat, this suggests that Charmander is adapted to a warm body, within limits.
 
-<b>Gain and cost.</b> A warmer body breaks down fat faster and moves and vaporizes fuel more readily, so more can be sprayed; this is the gain in Special Attack. If the higher supply persists, reserves drain quickly and cooling the overheated body uses water and energy; this is the loss of HP. On our reading, Solar Power is not a kind of photosynthesis that harvests new energy. It is sunlight prompting the body to spend its own fuel faster. At about 70 W, sunlight is far too weak, compared with the attack flame we assumed, to power that flame directly.
+<b>Benefits and costs.</b> A warmer body breaks down fat faster and moves and vaporizes fuel more readily, so more can be sprayed; this is the gain in Special Attack. If the higher supply persists, reserves drain quickly and cooling the overheated body uses water and energy; this is the loss of HP. On our reading, Solar Power is not a kind of photosynthesis that harvests new energy. It is sunlight prompting the body to spend its own fuel faster. At about 70 W, sunlight is far too weak, compared with the attack flame we assumed, to power that flame directly.
 
 <a name="c74"></a>
 

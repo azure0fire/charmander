@@ -1,4 +1,4 @@
-# 🔥 파이리에 관한 연구
+# 🔥 파이리 꼬리 불꽃의 점화·유지 기전과 화염 온도에 관한 연구
 
 **파이리의 꼬리 불꽃은 어떻게 켜지고, 왜 꺼지면 안 될까요?**
 
@@ -27,7 +27,7 @@
 | 불은 처음에 어떻게 켜질까? | [Ⅳ. 불꽃의 구조와 생명 연동](논문/국문/파이리에%20관한%20연구.md#c4) |
 | 기분에 따라 불꽃이 정말 달라질까? | [Ⅴ. 상태에 따른 불꽃의 변화](논문/국문/파이리에%20관한%20연구.md#c5) |
 | 비 오는 날이나 잘 때는 괜찮을까? | [Ⅵ. 생활 환경과 안전](논문/국문/파이리에%20관한%20연구.md#c6) |
-| 맹화와 선파워는 무슨 원리일까? | [Ⅶ. 배틀 설정의 해석](논문/국문/파이리에%20관한%20연구.md#c7) |
+| 맹화와 선파워는 무슨 원리일까? | [Ⅶ. 배틀 능력치와 특성의 해석](논문/국문/파이리에%20관한%20연구.md#c7) |
 
 ### 🌡️ 결과 미리 보기
 
@@ -49,7 +49,7 @@ Charmander hatches with its tail already alight, and it is said to die if that f
 
 | Read online | Download |
 |:---:|:---:|
-| [Charmander: The Flame That Must Not Go Out](논문/영문/A%20Study%20on%20Charmander.md) | [PDF](논문/영문/A%20Study%20on%20Charmander.pdf) |
+| [Ignition, Maintenance and Temperature of the Tail Flame of Charmander](논문/영문/A%20Study%20on%20Charmander.md) | [PDF](논문/영문/A%20Study%20on%20Charmander.pdf) |
 
 ### ✨ Jump to a question
 
@@ -58,7 +58,7 @@ Charmander hatches with its tail already alight, and it is said to die if that f
 | How is the flame first lit? | [4. Flame Structure and Life Linkage](논문/영문/A%20Study%20on%20Charmander.md#c4) |
 | Does the flame really change with mood? | [5. How the Flame Changes with State](논문/영문/A%20Study%20on%20Charmander.md#c5) |
 | What about rain or bedtime? | [6. Living Environment and Safety](논문/영문/A%20Study%20on%20Charmander.md#c6) |
-| How do Blaze and Solar Power work? | [7. Interpreting the Battle Data](논문/영문/A%20Study%20on%20Charmander.md#c7) |
+| How do Blaze and Solar Power work? | [7. Analysis of Battle Statistics and Abilities](논문/영문/A%20Study%20on%20Charmander.md#c7) |
 
 ### 🌡️ A peek at the results
 
@@ -80,7 +80,7 @@ These are calculations resting on stated assumptions, not measurements.
 
 | ウェブで読む | ダウンロード |
 |:---:|:---:|
-| [ヒトカゲの尾の炎に関する一考察](논문/일문/ヒトカゲに関する研究.md) | [PDF](논문/일문/ヒトカゲに関する研究.pdf) |
+| [ヒトカゲの尾の炎の点火・維持機構と火炎温度に関する研究](논문/일문/ヒトカゲに関する研究.md) | [PDF](논문/일문/ヒトカゲに関する研究.pdf) |
 
 ### ✨ 気になるところから
 
@@ -89,7 +89,7 @@ These are calculations resting on stated assumptions, not measurements.
 | 炎は最初にどうやって灯るの？ | [4. 炎の構造と生命との連動](논문/일문/ヒトカゲに関する研究.md#c4) |
 | 気分で炎は本当に変わるの？ | [5. 状態による炎の変化](논문/일문/ヒトカゲに関する研究.md#c5) |
 | 雨の日や寝るときは大丈夫？ | [6. 生活環境と安全](논문/일문/ヒトカゲに関する研究.md#c6) |
-| 「もうか」と「サンパワー」の仕組みは？ | [7. バトル設定の解釈](논문/일문/ヒトカゲに関する研究.md#c7) |
+| 「もうか」と「サンパワー」の仕組みは？ | [7. バトル能力値と特性の解釈](논문/일문/ヒトカゲに関する研究.md#c7) |
 
 ### 🌡️ 結果を少しだけ
 

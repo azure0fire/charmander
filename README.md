@@ -4,11 +4,11 @@
 
 **청화** · **Aiden Azure** · **青木 炎也**
 
-[한국어](#-한국어) · [English](#-english) · [日本語](#-日本語)
+[한국어](#한국어) · [English](#english) · [日本語](#日本語)
 
 ---
 
-## 🇰🇷 한국어
+## 한국어
 
 안녕하세요, **청화**입니다. 찾아와 주셔서 반갑습니다.
 
@@ -39,7 +39,7 @@
 
 ---
 
-## 🇺🇸 English
+## English
 
 Hi, I'm **Aiden Azure**. Thanks for stopping by.
 
@@ -70,7 +70,7 @@ These are calculations resting on stated assumptions, not measurements.
 
 ---
 
-## 🇯🇵 日本語
+## 日本語
 
 はじめまして、**青木 炎也**です。ご覧いただきありがとうございます。
 

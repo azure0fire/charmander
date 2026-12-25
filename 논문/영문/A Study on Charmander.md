@@ -1,4 +1,4 @@
-[한국어](파이리에%20관한%20연구.md) · [日本語](ヒトカゲに関する研究.md) · [PDF](A%20Study%20on%20Charmander.pdf)
+[한국어](../국문/파이리에%20관한%20연구.md) · [日本語](../일문/ヒトカゲに関する研究.md) · [PDF](A%20Study%20on%20Charmander.pdf)
 
 # Charmander: The Flame That Must Not Go Out
 

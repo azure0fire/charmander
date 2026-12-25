@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 680 865" width="680" height="865" class="" style="font-family:'Times New Roman',Georgia,serif"><style><![CDATA[
+:root{--desk:#e9e6e1;--paper:#fffefb;--ink:#1c1a18;--sub:#5b554e;--line:#2b2825;--soft:#cfc8be;--head:#f0ece5;--accent:#b3401b}
+:root[data-theme="light"]{--desk:#e9e6e1;--paper:#fffefb;--ink:#1c1a18;--sub:#5b554e;--line:#2b2825;--soft:#cfc8be;--head:#f0ece5;--accent:#b3401b;color-scheme:light}
+svg text{fill:var(--ink);font-size:14px}
+svg text.hd{font-weight:700;font-size:16px}
+svg.art text{font-size:18px}
+svg .box{fill:var(--head);stroke:var(--line)}
+svg .ln{stroke:var(--line);stroke-width:1.5;fill:none}
+svg .fl{fill:var(--accent)}
+]]></style><rect width="680" height="865" fill="#fffefb"/>
+<text x="20" y="24" text-anchor="start" class="hd">(A) Ignition at hatching: happens only once</text>
+<path class="box" d="M48 225 C44 165 40 112 110 105 C180 112 176 165 172 225" />
+<path class="ln" d="M62 165 Q110 110 158 165 Q110 220 62 165 Z" />
+<path class="ln" d="M110 138 V192" />
+<text x="87" y="170" text-anchor="middle">Fuel</text>
+<text x="133" y="162" text-anchor="middle">Igniting</text>
+<text x="133" y="180" text-anchor="middle">agent</text>
+<path class="box" d="M278 225 C274 165 270 112 340 105 C410 112 406 165 402 225" />
+<path class="ln" d="M292 165 Q340 110 388 165 Q340 220 292 165 Z" />
+<path class="ln" d="M340 138 l-6 9 l11 9 l-11 9 l11 9 l-5 18" />
+<circle cx="314" cy="159" r="4" fill="#f7b733"/>
+<circle cx="322" cy="175" r="4" fill="#f7b733"/>
+<circle cx="331" cy="151" r="4" fill="#f7b733"/>
+<circle cx="352" cy="177" r="4" fill="var(--accent)"/>
+<circle cx="360" cy="155" r="4" fill="var(--accent)"/>
+<circle cx="368" cy="169" r="4" fill="var(--accent)"/>
+<circle cx="308" cy="171" r="4" fill="#f7b733"/>
+<circle cx="346" cy="163" r="4" fill="var(--accent)"/>
+<path class="ln" d="M320 98 l-9 -14 M340 94 v-18 M360 98 l9 -14" />
+<path class="box" d="M508 225 C504 165 500 112 570 105 C640 112 636 165 632 225" />
+<path class="ln" d="M522 165 Q570 110 618 165 Q570 220 522 165 Z" />
+<path class="fl" d="M570 106 c-26 0 -34 -22 -23 -41 c6 -11 15 -15 14 -34 c11 8 14 15 14 24 c5 -9 3 -22 -2 -31 c22 17 34 43 26 61 c-4 13 -13 21 -29 21 Z" />
+<path class="ln" d="M570 138 L570 110 M566 118 L570 110 L574 118" />
+<text x="570" y="170" text-anchor="middle">Empty</text>
+<text x="110" y="250" text-anchor="middle" class="hd">① Stored apart</text>
+<text x="110" y="272" text-anchor="middle">A thin membrane divides two chambers</text>
+<text x="340" y="250" text-anchor="middle" class="hd">② Membrane bursts</text>
+<text x="340" y="272" text-anchor="middle">Impact mixes them; heat rises</text>
+<text x="570" y="250" text-anchor="middle" class="hd">③ Ignition</text>
+<text x="570" y="272" text-anchor="middle">The agent is used up</text>
+<path class="ln" d="M190 165 L260 165 M252 161 L260 165 L252 169" />
+<path class="ln" d="M420 165 L490 165 M482 161 L490 165 L482 169" />
+<path class="ln" d="M20 298 H660" stroke-dasharray="4 5"/>
+<text x="20" y="328" text-anchor="start" class="hd">(B) Ordinary burning: tail-tip section (calm)</text>
+<path class="box" d="M215 855 C220 750 205 620 250 560 C285 515 395 515 430 560 C475 620 460 750 465 855" />
+<path class="ln" d="M235 855 C240 750 228 632 265 580 C295 542 385 542 415 580 C452 632 440 750 445 855" stroke-dasharray="6 4"/>
+<path class="ln" d="M224 640 q8 9 17 0" />
+<path class="ln" d="M445 640 q8 9 17 0" />
+<path class="ln" d="M224 668 q8 9 17 0" />
+<path class="ln" d="M445 668 q8 9 17 0" />
+<path class="ln" d="M224 696 q8 9 17 0" />
+<path class="ln" d="M445 696 q8 9 17 0" />
+<path class="ln" d="M218 724 q8 9 17 0" />
+<path class="ln" d="M445 724 q8 9 17 0" />
+<path class="ln" d="M218 752 q8 9 17 0" />
+<path class="ln" d="M445 752 q8 9 17 0" />
+<path class="ln" d="M218 780 q8 9 17 0" />
+<path class="ln" d="M445 780 q8 9 17 0" />
+<path class="ln" d="M218 808 q8 9 17 0" />
+<path class="ln" d="M445 808 q8 9 17 0" />
+<path class="ln" d="M218 836 q8 9 17 0" />
+<path class="ln" d="M445 836 q8 9 17 0" />
+<rect x="386" y="705" width="26" height="31" rx="8" fill="var(--paper)" stroke="var(--line)"/>
+<rect x="386" y="742" width="26" height="31" rx="8" fill="var(--paper)" stroke="var(--line)"/>
+<rect x="386" y="779" width="26" height="31" rx="8" fill="var(--paper)" stroke="var(--line)"/>
+<rect x="386" y="816" width="26" height="31" rx="8" fill="var(--paper)" stroke="var(--line)"/>
+<path class="ln" d="M300 855 C300 800 325 770 325 720" style="stroke:#1a5fb4;stroke-width:10"/>
+<path class="ln" d="M300 842 L302 800 M298 808 L302 800 L306 808" />
+<path class="ln" d="M365 855 C365 760 395 690 362 600" style="stroke:#c99700;stroke-width:3"/>
+<ellipse cx="340" cy="678" rx="58" ry="46" fill="#f7b733" fill-opacity=".45" stroke="var(--line)" stroke-width="1.5"/>
+<text x="340" y="684" text-anchor="middle">Flame gland</text>
+<path class="ln" d="M332 633 V530 M348 633 V530" />
+<ellipse cx="322" cy="596" rx="11" ry="8" fill="var(--accent)"/>
+<ellipse cx="358" cy="596" rx="11" ry="8" fill="var(--accent)"/>
+<path class="ln" d="M340 628 L340 550 M336 558 L340 550 L344 558" />
+<path class="ln" d="M340 535 C270 535 248 478 275 430 C292 400 318 388 312 345 C345 365 355 385 356 405 C368 388 368 370 362 355 C412 395 440 455 422 495 C408 522 385 535 340 535 Z" style="stroke:#1a5fb4;stroke-width:4" stroke-dasharray="7 5"/>
+<path class="fl" d="M340 530 C285 530 268 483 290 443 C304 418 330 405 325 372 C350 396 352 420 350 438 C362 425 368 408 366 395 C400 428 418 468 404 498 C393 519 372 530 340 530 Z" />
+<path d="M340 530 C312 530 303 505 314 483 C322 468 338 458 340 432 C360 455 376 486 366 510 C361 522 353 530 340 530 Z" fill="#f7b733"/>
+<path class="ln" d="M196 380 L283 418" />
+<circle cx="283" cy="418" r="3.5" fill="var(--line)"/>
+<text x="190" y="385" text-anchor="end">Reaction zone</text>
+<text x="190" y="405" text-anchor="end">Burns where it meets oxygen</text>
+<path class="ln" d="M196 450 L297 468" />
+<circle cx="297" cy="468" r="3.5" fill="var(--line)"/>
+<text x="190" y="455" text-anchor="end">Luminous zone</text>
+<text x="190" y="475" text-anchor="end">Soot glows</text>
+<path class="ln" d="M196 520 L327 505" />
+<circle cx="327" cy="505" r="3.5" fill="var(--line)"/>
+<text x="190" y="525" text-anchor="end">Fuel-vapor zone</text>
+<text x="190" y="545" text-anchor="end">Fuel not yet burned</text>
+<path class="ln" d="M196 595 L322 596" />
+<circle cx="322" cy="596" r="3.5" fill="var(--line)"/>
+<text x="190" y="600" text-anchor="end">Sphincter</text>
+<text x="190" y="620" text-anchor="end">Regulates flow</text>
+<path class="ln" d="M196 685 L290 690" />
+<circle cx="290" cy="690" r="3.5" fill="var(--line)"/>
+<text x="190" y="690" text-anchor="end">Flame gland</text>
+<text x="190" y="710" text-anchor="end">Holds fuel briefly</text>
+<path class="ln" d="M196 775 L308 790" />
+<circle cx="308" cy="790" r="3.5" fill="var(--line)"/>
+<text x="190" y="780" text-anchor="end">Fuel vessel</text>
+<text x="190" y="800" text-anchor="end">Carries fat products</text>
+<path class="ln" d="M489 585 L428 610" />
+<circle cx="428" cy="610" r="3.5" fill="var(--line)"/>
+<text x="495" y="590" text-anchor="start">Heat-resistant tissue</text>
+<text x="495" y="610" text-anchor="start">Shields the body</text>
+<path class="ln" d="M489 665 L456 675" />
+<circle cx="456" cy="675" r="3.5" fill="var(--line)"/>
+<text x="495" y="670" text-anchor="start">Scaly skin</text>
+<path class="ln" d="M489 730 L383 686" />
+<circle cx="383" cy="686" r="3.5" fill="var(--line)"/>
+<text x="495" y="735" text-anchor="start">Sympathetic nerve</text>
+<text x="495" y="755" text-anchor="start">Opens / closes signal</text>
+<path class="ln" d="M489 800 L412 796" />
+<circle cx="412" cy="796" r="3.5" fill="var(--line)"/>
+<text x="495" y="805" text-anchor="start">Tail bone</text>
+<path class="ln" d="M228 424 L258 430 M251 425 L258 430 L249 432" />
+<path class="ln" d="M458 424 L428 430 M437 432 L428 430 L435 425" />
+<path class="ln" d="M228 464 L258 470 M251 465 L258 470 L249 472" />
+<path class="ln" d="M458 464 L428 470 M437 472 L428 470 L435 465" />
+<text x="478" y="445" text-anchor="start">Oxygen in air</text>
+<text x="228" y="348" text-anchor="end">Oxygen</text>
+<path class="ln" d="M234 350 L268 385 M265 376 L268 385 L260 382" />
+<path class="ln" d="M430 505 C470 530 440 585 382 650" style="stroke:var(--accent);stroke-width:2.5" stroke-dasharray="5 4"/>
+<path class="ln" d="M390 642 L380 653 M388 650 L380 653 L383 644" />
+<text x="470" y="527" text-anchor="start">Heat return</text>
+<text x="470" y="547" text-anchor="start">→ vaporizes fuel</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 355" width="600" height="355" class="" style="font-family:Batang,'바탕','Nanum Myeongjo',serif"><style><![CDATA[
+:root{--desk:#e9e6e1;--paper:#fffefb;--ink:#1c1a18;--sub:#5b554e;--line:#2b2825;--soft:#cfc8be;--head:#f0ece5;--accent:#b3401b}
+:root[data-theme="light"]{--desk:#e9e6e1;--paper:#fffefb;--ink:#1c1a18;--sub:#5b554e;--line:#2b2825;--soft:#cfc8be;--head:#f0ece5;--accent:#b3401b;color-scheme:light}
+svg text{fill:var(--ink);font-size:14px}
+svg text.hd{font-weight:700;font-size:16px}
+svg.art text{font-size:18px}
+svg .box{fill:var(--head);stroke:var(--line)}
+svg .ln{stroke:var(--line);stroke-width:1.5;fill:none}
+svg .fl{fill:var(--accent)}
+]]></style><rect width="600" height="355" fill="#fffefb"/>
+<line x1="80" y1="300" x2="580" y2="300" stroke="var(--soft)"/><text x="72" y="305" text-anchor="end">600</text>
+<line x1="80" y1="223" x2="580" y2="223" stroke="var(--soft)"/><text x="72" y="228" text-anchor="end">1,000</text>
+<line x1="80" y1="146" x2="580" y2="146" stroke="var(--soft)"/><text x="72" y="151" text-anchor="end">1,400</text>
+<line x1="80" y1="69" x2="580" y2="69" stroke="var(--soft)"/><text x="72" y="74" text-anchor="end">1,800</text>
+<text x="122" y="322" text-anchor="middle">0.4</text>
+<text x="205" y="322" text-anchor="middle">0.5</text>
+<text x="288" y="322" text-anchor="middle">0.6</text>
+<text x="372" y="322" text-anchor="middle">0.7</text>
+<text x="455" y="322" text-anchor="middle">0.8</text>
+<text x="538" y="322" text-anchor="middle">0.9</text>
+<path d="M80 282.3 L580 62.4" fill="none" stroke="var(--line)" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M80 278.9 L580 53.3" fill="none" stroke="var(--line)" stroke-width="2" stroke-dasharray=""/>
+<path d="M80 275.5 L580 44.1" fill="none" stroke="var(--line)" stroke-width="1" stroke-dasharray="2 3"/>
+<circle class="fl" cx="122" cy="260.1" r="6"/><text x="116" y="250" text-anchor="end">쇠약</text>
+<circle class="fl" cx="272" cy="192.4" r="6"/><text x="280" y="214" text-anchor="start">즐거움</text>
+<circle class="fl" cx="305" cy="177.4" r="6"/><text x="297" y="167" text-anchor="end">평온</text>
+<circle class="fl" cx="455" cy="109.7" r="6"/><text x="449" y="100" text-anchor="end">분노</text>
+<text x="330" y="346" text-anchor="middle">효율 η</text><text x="80" y="18">온도 (℃)</text>
+<text x="580" y="262" text-anchor="end">실선 T_ad 2,250 K · 긴 점선 2,200 K · 짧은 점선 2,300 K</text>
+</svg>

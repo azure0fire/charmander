@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 285" width="600" height="285" class="" style="font-family:'Yu Mincho','游明朝','Hiragino Mincho ProN','Noto Serif JP',serif"><style><![CDATA[
+:root{--desk:#e9e6e1;--paper:#fffefb;--ink:#1c1a18;--sub:#5b554e;--line:#2b2825;--soft:#cfc8be;--head:#f0ece5;--accent:#b3401b}
+:root[data-theme="light"]{--desk:#e9e6e1;--paper:#fffefb;--ink:#1c1a18;--sub:#5b554e;--line:#2b2825;--soft:#cfc8be;--head:#f0ece5;--accent:#b3401b;color-scheme:light}
+svg text{fill:var(--ink);font-size:14px}
+svg text.hd{font-weight:700;font-size:16px}
+svg.art text{font-size:18px}
+svg .box{fill:var(--head);stroke:var(--line)}
+svg .ln{stroke:var(--line);stroke-width:1.5;fill:none}
+svg .fl{fill:var(--accent)}
+]]></style><rect width="600" height="285" fill="#fffefb"/>
+<line x1="70" y1="250.0" x2="580" y2="250.0" stroke="var(--soft)"/><text x="62" y="255.0" text-anchor="end">0</text>
+<line x1="70" y1="187.5" x2="580" y2="187.5" stroke="var(--soft)"/><text x="62" y="192.5" text-anchor="end">500</text>
+<line x1="70" y1="125.0" x2="580" y2="125.0" stroke="var(--soft)"/><text x="62" y="130.0" text-anchor="end">1,000</text>
+<line x1="70" y1="62.5" x2="580" y2="62.5" stroke="var(--soft)"/><text x="62" y="67.5" text-anchor="end">1,500</text>
+<rect class="fl" x="110" y="149.125" width="60" height="100.875"/><path class="ln" d="M140 136.625 V161.625 M130 136.625 H150 M130 161.625 H150"/><text x="140" y="128.625" text-anchor="middle">807℃</text><text x="140" y="272" text-anchor="middle">衰弱</text>
+<rect class="fl" x="230" y="105.25" width="60" height="144.75"/><path class="ln" d="M260 92.75 V117.75 M250 92.75 H270 M250 117.75 H270"/><text x="260" y="84.75" text-anchor="middle">1,158℃</text><text x="260" y="272" text-anchor="middle">喜び</text>
+<rect class="fl" x="350" y="95.5" width="60" height="154.5"/><path class="ln" d="M380 83.0 V108.0 M370 83.0 H390 M370 108.0 H390"/><text x="380" y="75.0" text-anchor="middle">1,236℃</text><text x="380" y="272" text-anchor="middle">平静</text>
+<rect class="fl" x="470" y="51.625" width="60" height="198.375"/><path class="ln" d="M500 39.125 V64.125 M490 39.125 H510 M490 64.125 H510"/><text x="500" y="31.125" text-anchor="middle">1,587℃</text><text x="500" y="272" text-anchor="middle">怒り</text>
+</svg>

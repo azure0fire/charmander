@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 360" width="600" height="360" class="" style="font-family:Batang,'바탕','Nanum Myeongjo',serif"><style><![CDATA[
+:root{--desk:#e9e6e1;--paper:#fffefb;--ink:#1c1a18;--sub:#5b554e;--line:#2b2825;--soft:#cfc8be;--head:#f0ece5;--accent:#b3401b}
+:root[data-theme="light"]{--desk:#e9e6e1;--paper:#fffefb;--ink:#1c1a18;--sub:#5b554e;--line:#2b2825;--soft:#cfc8be;--head:#f0ece5;--accent:#b3401b;color-scheme:light}
+svg text{fill:var(--ink);font-size:14px}
+svg text.hd{font-weight:700;font-size:16px}
+svg.art text{font-size:18px}
+svg .box{fill:var(--head);stroke:var(--line)}
+svg .ln{stroke:var(--line);stroke-width:1.5;fill:none}
+svg .fl{fill:var(--accent)}
+]]></style><rect width="600" height="360" fill="#fffefb"/>
+<line x1="30" y1="300" x2="580" y2="300" stroke="var(--line)"/>
+<path d="M80 300 C66 300 70 291 80 280 C90 291 94 300 80 300Z" fill="#c9451f"/><path d="M80 300 C71 300 74 294 80 286 C86 294 89 300 80 300Z" fill="#f29a2e"/><path d="M80 300 C75 300 76 297 80 293 C84 297 85 300 80 300Z" fill="#fbdc7a"/>
+<text x="80" y="324" text-anchor="middle" font-weight="700">쇠약</text><text x="80" y="344" text-anchor="middle">유량 0.25 · 810℃</text>
+<path d="M220 300 C190 300 199 264 220 220 C241 264 250 300 220 300Z" fill="#c9451f"/><path d="M220 300 C200 300 206 276 220 246 C234 276 240 300 220 300Z" fill="#f29a2e"/><path d="M220 300 C209 300 212 287 220 271 C228 287 231 300 220 300Z" fill="#fbdc7a"/>
+<text x="220" y="324" text-anchor="middle" font-weight="700">평온</text><text x="220" y="344" text-anchor="middle">유량 1 · 1,240℃</text>
+<path d="M360 300 C324 300 335 257 386 204 C393 257 396 300 360 300Z" fill="#c9451f"/><path d="M360 300 C336 300 343 271 376 235 C381 271 384 300 360 300Z" fill="#f29a2e"/><path d="M360 300 C347 300 351 284 366 265 C371 284 373 300 360 300Z" fill="#fbdc7a"/>
+<text x="360" y="324" text-anchor="middle" font-weight="700">즐거움</text><text x="360" y="344" text-anchor="middle">유량 1.2 · 1,160℃</text>
+<path d="M505 300 C455 300 460 228 477 192 C466 156 474 127 483 113 C494 151 497 108 511 60 C508 120 522 132 533 103 C525 168 555 228 539 264 C533 300 516 300 505 300Z" fill="#c9451f"/><path d="M505 300 C472 300 475 251 487 227 C479 202 485 182 490 173 C498 199 499 169 508.6 137 C507 178 516 186 523 166 C518 210 538 251 527 276 C523 300 512 300 505 300Z" fill="#f29a2e"/><path d="M505 300 C487 300 489 274 495 261 C491 248 494 238 497 233 C501 246 502 231 506.5 214 C506 235 511 240 515 229 C512 252 523 274 517 287 C515 300 509 300 505 300Z" fill="#fbdc7a"/>
+<text x="505" y="324" text-anchor="middle" font-weight="700">분노</text><text x="505" y="344" text-anchor="middle">유량 3 · 1,590℃</text>
+<path d="M330 222 q-14 8 -4 22 M404 222 q14 8 4 22" fill="none" stroke="var(--line)"/><text x="368" y="184" text-anchor="middle">좌우로 흔들림</text>
+</svg>
